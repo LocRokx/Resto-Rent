@@ -1,0 +1,255 @@
+[
+  {
+    "id": 1,
+    "name": "Mission Chinese Food",
+    "neighborhood": "Manhattan",
+    "photograph": "1.jpg",
+    "address": "171 E Broadway, New York, NY 10002",
+    "cuisine_type": "Asian",
+    "total_tables": 8,
+    "operating_hours": {
+      "Monday": "5:30 pm - 11:00 pm",
+      "Tuesday": "5:30 pm - 11:00 pm",
+      "Wednesday": "5:30 pm - 11:00 pm",
+      "Thursday": "5:30 pm - 11:00 pm",
+      "Friday": "5:30 pm - 12:00 am",
+      "Saturday": "12:00 pm - 12:00 am",
+      "Sunday": "12:00 pm - 11:00 pm"
+    },
+    "reviews": [
+      { "name": "Steve", "date": "October 26, 2016", "rating": 4, "comments": "Inventive menu, the kung pao pastrami is a must." },
+      { "name": "Morgan", "date": "October 26, 2016", "rating": 4, "comments": "Loud and busy but the food is worth the wait." },
+      { "name": "Jason", "date": "October 26, 2016", "rating": 3, "comments": "Good food, service was slow on a Friday night." }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Emily",
+    "neighborhood": "Brooklyn",
+    "photograph": "2.jpg",
+    "address": "919 Fulton St, Brooklyn, NY 11238",
+    "cuisine_type": "Pizza",
+    "total_tables": 6,
+    "operating_hours": {
+      "Monday": "5:30 pm - 11:00 pm",
+      "Tuesday": "5:30 pm - 11:00 pm",
+      "Wednesday": "5:30 pm - 11:00 pm",
+      "Thursday": "5:30 pm - 11:00 pm",
+      "Friday": "5:30 pm - 11:00 pm",
+      "Saturday": "5:00 pm - 11:30 pm",
+      "Sunday": "12:00 pm - 10:00 pm"
+    },
+    "reviews": [
+      { "name": "Priya", "date": "March 2, 2017", "rating": 5, "comments": "The Emmy burger lives up to the hype." },
+      { "name": "Daniel", "date": "March 14, 2017", "rating": 4, "comments": "Excellent wood-fired pizza, cozy space." },
+      { "name": "Ana", "date": "April 1, 2017", "rating": 4, "comments": "Great date spot, book ahead." }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Kang Ho Dong Baekjeong",
+    "neighborhood": "Manhattan",
+    "photograph": "3.jpg",
+    "address": "1 E 32nd St, New York, NY 10016",
+    "cuisine_type": "Korean BBQ",
+    "total_tables": 12,
+    "operating_hours": {
+      "Monday": "11:30 am - 1:00 am",
+      "Tuesday": "11:30 am - 1:00 am",
+      "Wednesday": "11:30 am - 1:00 am",
+      "Thursday": "11:30 am - 1:00 am",
+      "Friday": "11:30 am - 2:00 am",
+      "Saturday": "11:30 am - 2:00 am",
+      "Sunday": "11:30 am - 1:00 am"
+    },
+    "reviews": [
+      { "name": "Hannah", "date": "May 5, 2017", "rating": 4, "comments": "Tabletop grilling done right." },
+      { "name": "Leo", "date": "May 20, 2017", "rating": 3, "comments": "Tasty but pricey for the portions." },
+      { "name": "Wei", "date": "June 3, 2017", "rating": 4, "comments": "Go with a group and order the combo." }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Katz's Delicatessen",
+    "neighborhood": "Manhattan",
+    "photograph": "4.jpg",
+    "address": "205 E Houston St, New York, NY 10002",
+    "cuisine_type": "Deli",
+    "total_tables": 15,
+    "operating_hours": {
+      "Monday": "8:00 am - 10:45 pm",
+      "Tuesday": "8:00 am - 10:45 pm",
+      "Wednesday": "8:00 am - 10:45 pm",
+      "Thursday": "8:00 am - 10:45 pm",
+      "Friday": "8:00 am - 2:45 am",
+      "Saturday": "8:00 am - 2:45 am",
+      "Sunday": "8:00 am - 10:45 pm"
+    },
+    "reviews": [
+      { "name": "Robert", "date": "July 12, 2017", "rating": 4, "comments": "The pastrami on rye is legendary for a reason." },
+      { "name": "Elena", "date": "July 30, 2017", "rating": 4, "comments": "Classic NYC experience, expect a queue." },
+      { "name": "Marcus", "date": "August 8, 2017", "rating": 4, "comments": "Huge portions, bring a friend." }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Roberta's Pizza",
+    "neighborhood": "Brooklyn",
+    "photograph": "5.jpg",
+    "address": "261 Moore St, Brooklyn, NY 11206",
+    "cuisine_type": "Pizza",
+    "total_tables": 10,
+    "operating_hours": {
+      "Monday": "11:00 am - 12:00 am",
+      "Tuesday": "11:00 am - 12:00 am",
+      "Wednesday": "11:00 am - 12:00 am",
+      "Thursday": "11:00 am - 12:00 am",
+      "Friday": "11:00 am - 12:00 am",
+      "Saturday": "10:00 am - 12:00 am",
+      "Sunday": "10:00 am - 12:00 am"
+    },
+    "reviews": [
+      { "name": "Sofia", "date": "September 1, 2017", "rating": 5, "comments": "Bee Sting pizza is perfection." },
+      { "name": "Tom", "date": "September 9, 2017", "rating": 4, "comments": "Great vibe in the backyard." },
+      { "name": "Nina", "date": "September 22, 2017", "rating": 3, "comments": "Good pies, long wait on weekends." }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Hometown BBQ",
+    "neighborhood": "Brooklyn",
+    "photograph": "6.jpg",
+    "address": "454 Van Brunt St, Brooklyn, NY 11231",
+    "cuisine_type": "BBQ",
+    "total_tables": 9,
+    "operating_hours": {
+      "Monday": "Closed",
+      "Tuesday": "12:00 pm - 10:00 pm",
+      "Wednesday": "12:00 pm - 10:00 pm",
+      "Thursday": "12:00 pm - 10:00 pm",
+      "Friday": "12:00 pm - 11:00 pm",
+      "Saturday": "12:00 pm - 11:00 pm",
+      "Sunday": "12:00 pm - 9:00 pm"
+    },
+    "reviews": [
+      { "name": "Jake", "date": "October 3, 2017", "rating": 4, "comments": "Brisket sells out early — go at noon." },
+      { "name": "Carmen", "date": "October 11, 2017", "rating": 4, "comments": "Texas-style BBQ that holds its own." },
+      { "name": "Olu", "date": "October 29, 2017", "rating": 4, "comments": "Live music and great ribs." }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Superiority Burger",
+    "neighborhood": "Manhattan",
+    "photograph": "7.jpg",
+    "address": "430 E 9th St, New York, NY 10009",
+    "cuisine_type": "Vegetarian",
+    "total_tables": 4,
+    "operating_hours": {
+      "Monday": "11:30 am - 10:00 pm",
+      "Tuesday": "Closed",
+      "Wednesday": "11:30 am - 10:00 pm",
+      "Thursday": "11:30 am - 10:00 pm",
+      "Friday": "11:30 am - 10:00 pm",
+      "Saturday": "11:30 am - 10:00 pm",
+      "Sunday": "11:30 am - 10:00 pm"
+    },
+    "reviews": [
+      { "name": "Ivy", "date": "November 2, 2017", "rating": 5, "comments": "Best veggie burger in the city, hands down." },
+      { "name": "Sam", "date": "November 15, 2017", "rating": 5, "comments": "Tiny spot, huge flavor." },
+      { "name": "Derek", "date": "November 28, 2017", "rating": 3, "comments": "Good but seating is nearly impossible." }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "The Dutch",
+    "neighborhood": "Manhattan",
+    "photograph": "8.jpg",
+    "address": "131 Sullivan St, New York, NY 10012",
+    "cuisine_type": "American",
+    "total_tables": 11,
+    "operating_hours": {
+      "Monday": "11:30 am - 10:00 pm",
+      "Tuesday": "11:30 am - 10:00 pm",
+      "Wednesday": "11:30 am - 10:00 pm",
+      "Thursday": "11:30 am - 10:00 pm",
+      "Friday": "11:30 am - 11:00 pm",
+      "Saturday": "10:00 am - 11:00 pm",
+      "Sunday": "10:00 am - 10:00 pm"
+    },
+    "reviews": [
+      { "name": "Grace", "date": "December 5, 2017", "rating": 4, "comments": "Oyster happy hour is a steal." },
+      { "name": "Victor", "date": "December 18, 2017", "rating": 4, "comments": "Solid American fare, great cocktails." },
+      { "name": "Mia", "date": "January 6, 2018", "rating": 4, "comments": "Lovely brunch, fried chicken is excellent." }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Mu Ramen",
+    "neighborhood": "Queens",
+    "photograph": "9.jpg",
+    "address": "1209 Jackson Ave, Long Island City, NY 11101",
+    "cuisine_type": "Japanese",
+    "total_tables": 5,
+    "operating_hours": {
+      "Monday": "Closed",
+      "Tuesday": "5:30 pm - 10:00 pm",
+      "Wednesday": "5:30 pm - 10:00 pm",
+      "Thursday": "5:30 pm - 10:00 pm",
+      "Friday": "5:30 pm - 11:00 pm",
+      "Saturday": "5:30 pm - 11:00 pm",
+      "Sunday": "5:30 pm - 9:30 pm"
+    },
+    "reviews": [
+      { "name": "Kenji", "date": "January 20, 2018", "rating": 5, "comments": "The tonkotsu broth is exceptional." },
+      { "name": "Laura", "date": "February 2, 2018", "rating": 3, "comments": "Great ramen, cramped seating." },
+      { "name": "Ben", "date": "February 17, 2018", "rating": 4, "comments": "Worth the trip to LIC." }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Casa Enrique",
+    "neighborhood": "Queens",
+    "photograph": "10.jpg",
+    "address": "5-48 49th Ave, Long Island City, NY 11101",
+    "cuisine_type": "Mexican",
+    "total_tables": 7,
+    "operating_hours": {
+      "Monday": "5:00 pm - 12:00 am",
+      "Tuesday": "5:00 pm - 12:00 am",
+      "Wednesday": "5:00 pm - 12:00 am",
+      "Thursday": "5:00 pm - 12:00 am",
+      "Friday": "5:00 pm - 12:00 am",
+      "Saturday": "11:00 am - 12:00 am",
+      "Sunday": "11:00 am - 12:00 am"
+    },
+    "reviews": [
+      { "name": "Rosa", "date": "March 3, 2018", "rating": 5, "comments": "Michelin-starred Mexican that still feels neighborly." },
+      { "name": "Ahmed", "date": "March 19, 2018", "rating": 5, "comments": "Mole de Piaxtla is unforgettable." },
+      { "name": "Claire", "date": "April 2, 2018", "rating": 4, "comments": "Outstanding cocktails and ceviche." }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Greg's Burgers",
+    "neighborhood": "Manhattan",
+    "photograph": "11.jpg",
+    "address": "88 Greenwich St, New York, NY 10006",
+    "cuisine_type": "Burgers",
+    "total_tables": 6,
+    "operating_hours": {
+      "Monday": "11:00 am - 9:00 pm",
+      "Tuesday": "11:00 am - 9:00 pm",
+      "Wednesday": "11:00 am - 9:00 pm",
+      "Thursday": "11:00 am - 9:00 pm",
+      "Friday": "11:00 am - 10:00 pm",
+      "Saturday": "12:00 pm - 10:00 pm",
+      "Sunday": "Closed"
+    },
+    "reviews": [
+      { "name": "Pat", "date": "April 20, 2018", "rating": 4, "comments": "No-nonsense smash burgers." },
+      { "name": "Dee", "date": "May 1, 2018", "rating": 4, "comments": "Crispy fries, fast service." },
+      { "name": "Omar", "date": "May 14, 2018", "rating": 4, "comments": "Reliable lunch spot downtown." }
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+# Build results
+bin/
+obj/
+out/
+
+# .NET / NuGet
+*.nupkg
+project.lock.json
+*.binlog
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Rider
+*.sln.iml
+
+# Local environment
+*.env
+.env.*
